@@ -1,0 +1,103 @@
+[
+  {
+    "title": "Basal Melt Controls on Ice Shelf Stability",
+    "year": 2024,
+    "venue": "Journal of Glaciology",
+    "type": "journal-article",
+    "role": "first-author",
+    "authors": [
+      "Ingrid Solberg",
+      "Lars Nyberg",
+      "Marta Kiel"
+    ],
+    "doi": "10.1017/jog.2024.014"
+  },
+  {
+    "title": "Seasonal Recharge of Subglacial Water Reservoirs",
+    "year": 2024,
+    "venue": "The Cryosphere",
+    "type": "journal-article",
+    "role": "co-author",
+    "authors": [
+      "Lars Nyberg",
+      "Ingrid Solberg",
+      "Anna Lund"
+    ],
+    "doi": "10.5194/tc-18-2201-2024"
+  },
+  {
+    "title": "Calving Front Retreat in a Warming Fjord",
+    "year": 2023,
+    "venue": "Nature Geoscience",
+    "type": "journal-article",
+    "role": "first-author",
+    "authors": [
+      "Ingrid Solberg",
+      "Chen Wei"
+    ],
+    "doi": "10.1038/s41561-023-01234-5"
+  },
+  {
+    "title": "Ocean Heat Flux Beneath Floating Ice Tongues",
+    "year": 2023,
+    "venue": "International Symposium on Polar Oceanography",
+    "type": "conference-paper",
+    "role": "first-author",
+    "authors": [
+      "Ingrid Solberg",
+      "Anna Lund",
+      "Marta Kiel"
+    ],
+    "doi": null
+  },
+  {
+    "title": "Automated Iceberg Tracking from Satellite Imagery",
+    "year": 2022,
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "type": "conference-paper",
+    "role": "first-author",
+    "authors": [
+      "Ingrid Solberg",
+      "Chen Wei",
+      "Lars Nyberg"
+    ],
+    "doi": "10.1109/IGARSS.2022.9876543"
+  },
+  {
+    "title": "Tidal Correction Scheme for Ice-Flow Models",
+    "year": 2022,
+    "venue": "Annals of Glaciology",
+    "type": "journal-article",
+    "role": "co-author",
+    "authors": [
+      "Marta Kiel",
+      "Ingrid Solberg"
+    ],
+    "doi": "10.1017/aog.2022.31"
+  },
+  {
+    "title": "Machine Learning for Glacier Surface Classification",
+    "year": 2021,
+    "venue": "Remote Sensing of Environment",
+    "type": "journal-article",
+    "role": "co-author",
+    "authors": [
+      "Chen Wei",
+      "Ingrid Solberg",
+      "Anna Lund"
+    ],
+    "doi": "10.1016/j.rse.2021.112500"
+  },
+  {
+    "title": "Seasonal Velocity Variations in Arctic Ice Caps",
+    "year": 2020,
+    "venue": "Polar Research",
+    "type": "journal-article",
+    "role": "first-author",
+    "authors": [
+      "Ingrid Solberg",
+      "Anna Lund"
+    ],
+    "doi": "10.33265/polar.v39.2020.3"
+  }
+]

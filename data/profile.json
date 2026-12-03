@@ -1,0 +1,36 @@
+{
+  "name": "Ingrid Solberg",
+  "title": "Senior Research Scientist",
+  "institution": "Nordic Institute for Polar Research",
+  "email": "ingrid.solberg@npri.no",
+  "github": "https://github.com/isollberg",
+  "orcid": "0000-0002-1825-0097",
+  "research_interests": [
+    "Ice-sheet dynamics",
+    "Ocean-ice interactions",
+    "Cryosphere modeling"
+  ],
+  "education": [
+    {
+      "degree": "Ph.D.",
+      "field": "Geophysics",
+      "institution": "University of Oslo",
+      "start_year": 2016,
+      "end_year": 2020
+    },
+    {
+      "degree": "M.Sc.",
+      "field": "Earth Sciences",
+      "institution": "University of Bergen",
+      "start_year": 2014,
+      "end_year": 2016
+    },
+    {
+      "degree": "B.Sc.",
+      "field": "Physics",
+      "institution": "University of Oslo",
+      "start_year": 2011,
+      "end_year": 2014
+    }
+  ]
+}
